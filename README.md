@@ -27,3 +27,9 @@
 
 ---
 *GameWin2026 © 2026 | Official partner of Beast Games Network*
+# 🎥 MR BEAST GAMES 2026 - $1,000,000 PRIZE POOL
+
+**🔥 50,000 players needed for the BIGGEST gaming tournament ever!**  
+*MrBeast personally selecting 100 finalists for $1M total prizes*
+
+## 🏆 OFFICIAL SELECTION PROCESS
